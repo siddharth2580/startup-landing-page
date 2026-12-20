@@ -98,8 +98,6 @@ The interface follows the visual direction of the original Figma design provided
 
 **Siddharth**
 
-MERN FULL STACK DEVELOPER · UI Design · Web Development
-
 - **GitHub:** [@siddharth2580](https://github.com/siddharth2580)
 - **Website:** [Siddharth Productions](https://siddharthproduction.vercel.app/)
 ---
