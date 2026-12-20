@@ -97,7 +97,7 @@ The interface follows the visual direction of the original Figma design provided
 ## 👨‍💻 Author
 
 **Siddharth**
-
+MERN FULL STACK DEVLOPER
 - **GitHub:** [@siddharth2580](https://github.com/siddharth2580)
 - **Website:** [Siddharth Productions](https://siddharthproduction.vercel.app/)
 ---
