@@ -109,5 +109,5 @@ Frontend Developer · UI Design · Web Development
   <br/>
   <sub>Turning design concepts into responsive web experiences.</sub>
   <br/><br/>
-  © 2026 Siddharth. All Rights Reserved.
+All rights reserved. © 2026 Siddharth Productions.
 </p>
